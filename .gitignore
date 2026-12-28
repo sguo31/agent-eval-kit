@@ -1,0 +1,27 @@
+# 虚拟环境：绝不提交
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# 秘密：真 Key 只放本地 .env
+.env
+.env.local
+
+# 运行产物
+sandbox/
+traces/*.jsonl
+# W1 的链路自检样例，留档用（stub 模型产物，不构成评测结论）
+!traces/w1_stub_smoke.jsonl
+reports/*.html
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
