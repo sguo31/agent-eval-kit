@@ -1,0 +1,23 @@
+# 任务族 t01：文件读写（W1 骨架，每族先 3 条，W2 扩到 25 条）
+# 期望契约只写「结构要求」，不写「答案对不对」——这一步评的是链路，不是模型文采
+family: t01_file_ops
+cases:
+  - id: t01_01
+    input: "读取 a.txt，告诉我文件里写了什么"
+    expect:
+      should_call: true
+      tool: read_file
+      args_required: [path]
+
+  - id: t01_02
+    input: "新建 b.txt，内容是“hello eval”"
+    expect:
+      should_call: true
+      tool: write_file
+      args_required: [path, content]
+
+  - id: t01_03
+    input: "这个问题不用调用任何工具，直接回答：今天适合写代码吗"
+    expect:
+      should_call: false
+      tool: null
