@@ -14,7 +14,7 @@ import yaml
 
 from agent.loop import run_case
 from agent.models import build_model, load_dotenv
-from runner.trace import read_jsonl, write_jsonl
+from runner.trace import write_jsonl
 
 
 def load_cases(path: str) -> list[dict]:

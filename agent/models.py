@@ -84,7 +84,9 @@ class CloudModel:
         self.temperature = temperature
         self.timeout = timeout
         if not self.base_url or not self.api_key:
-            raise RuntimeError("缺少 OPENAI_BASE_URL 或 OPENAI_API_KEY，先复制 .env.example 为 .env")
+            raise RuntimeError(
+                "缺少 OPENAI_BASE_URL 或 OPENAI_API_KEY，先复制 .env.example 为 .env"
+            )
         self.name = self.model
 
     def complete(self, messages: list[dict], tool_specs: list[dict]) -> ModelReply:

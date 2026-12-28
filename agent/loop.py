@@ -10,7 +10,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-from agent.models import ModelReply, ToolCall
+from agent.models import ModelReply
 from mcp_server import tools
 from runner.trace import digest, validate_trace
 
