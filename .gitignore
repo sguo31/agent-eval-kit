@@ -20,8 +20,10 @@ traces/*.jsonl
 !traces/w1_stub_smoke.jsonl
 reports/*.html
 
-# 编辑器与系统
-.vscode/
+# 编辑器与系统：settings/extensions 要进仓库，别人 clone 才能一键跑起来
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 .idea/
 .DS_Store
 Thumbs.db
